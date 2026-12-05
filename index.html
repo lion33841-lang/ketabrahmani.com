@@ -1,0 +1,1978 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="فروشگاه کتاب رحمانی؛ عرضه کتاب، قرآن و محصولات فرهنگی و قرآنی"
+    />
+    <meta name="theme-color" content="#18a7a0" />
+    <title>کتاب رحمانی</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="logo.png" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="top-header">
+        <div class="container header-main">
+          <a href="#home" class="logo" id="homeBtn" aria-label="صفحه اصلی">
+            <img src="logo.png" alt="لوگوی کتاب رحمانی" />
+          </a>
+
+          <div class="search-box">
+            <button class="search-submit" id="searchSubmitBtn" type="button" aria-label="شروع جست‌وجو">⌕</button>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="جستجو در کتاب، قرآن و محصولات فرهنگی..."
+              aria-label="جستجو در محصولات"
+              autocomplete="off"
+              aria-autocomplete="list"
+            />
+          </div>
+
+          <button class="login-btn" id="loginBtn" type="button">
+            👤 ورود | ثبت‌نام
+          </button>
+
+          <button
+            class="profile-btn"
+            id="profileBtn"
+            type="button"
+            style="display: none"
+            aria-label="حساب کاربری"
+          >
+            <svg
+              class="profile-svg"
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <circle
+                cx="32"
+                cy="20"
+                r="10"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="5"
+              />
+              <path
+                d="M15 52 C15 40 22 34 32 34 C42 34 49 40 49 52"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="5"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span id="profileName">حساب کاربری</span>
+          </button>
+
+          <button
+            class="cart-btn"
+            id="cartBtn"
+            type="button"
+            aria-label="مشاهده سبد خرید"
+          >
+            🛒 سبد خرید
+            <b id="cartCount" aria-live="polite">۰</b>
+          </button>
+        </div>
+      </div>
+
+      <!-- MENU -->
+      <div class="menu-bar">
+        <div class="container menu-content">
+          <div class="menu-special-links"><button class="category-menu" id="allProductsBtn" type="button">☰ دسته‌بندی کالاها</button></div>
+
+          <nav aria-label="منوی اصلی">
+            <a href="#home" class="active">صفحه اصلی</a>
+            <a href="#products">فروشگاه</a>
+            <a href="#religiousCurriculum">کتاب‌های علوم دینی</a>
+            <a href="#categories">دسته‌بندی‌ها</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+          </nav>
+
+          <span class="shipping">🚚 ارسال سریع</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <span class="hero-small store-name">کتاب رحمانی</span>
+
+            <h1>
+              کتاب و محصولات
+              <span>قرآنی</span>
+            </h1>
+
+            <p class="site-description">
+              کتاب، قرآن و محصولات فرهنگی مورد نیاز خود را با خیال راحت از
+              فروشگاه کتاب رحمانی تهیه کنید.
+            </p>
+
+            <button class="hero-btn" id="shopBtn" type="button">
+              مشاهده محصولات
+            </button>
+          </div>
+
+          <div class="hero-box">
+            <div class="hero-book" aria-hidden="true">📖</div>
+            <h2>دنیای کتاب</h2>
+            <p>قرآن، کتاب و محصولات فرهنگی</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- کتاب‌های علوم دینی؛ متصل به محصولات، سبد خرید و ثبت سفارش اصلی -->
+      <section class="religious-curriculum-section" id="religiousCurriculum">
+        <div class="container">
+          <div class="curriculum-hero-banner-wrap">
+            <img
+              class="curriculum-hero-banner"
+              src="curriculum-banner.jpg"
+              alt="کتاب‌های علوم دینی انتشارات اولوالالباب؛ شامل صحیح بخاری، صحیح مسلم، جامع ترمذی، ابی داوود، سنن ابن ماجه و سنن نسائی در کنار تصویر مسجد"
+              width="1200"
+              height="250"
+              fetchpriority="high"
+            >
+          </div>
+
+          <section class="curriculum-catalog" id="curriculumCatalog" hidden aria-label="دریافت فهرست کتاب‌های علوم دینی">
+            <div class="curriculum-catalog-mark" aria-hidden="true">✧<span>📖</span>✧</div>
+            <div class="curriculum-catalog-copy">
+              <h3 id="curriculumCatalogTitle">فهرست کامل کتاب‌های علوم دینی</h3>
+              <p id="curriculumCatalogDescription">مشاهده و دریافت فهرست کتاب‌ها به صورت فایل</p>
+            </div>
+            <div class="curriculum-catalog-actions" id="curriculumCatalogActions"></div>
+          </section>
+
+          <section class="curriculum-step" id="curriculumAudienceStep">
+            <h3>آغاز مسیر یادگیری</h3>
+            <div class="curriculum-choice-grid">
+              <button class="curriculum-choice" type="button" data-curriculum-audience="sisters"><strong>خواهران</strong><small>۸ سال + دوره حدیث</small></button>
+              <button class="curriculum-choice" type="button" data-curriculum-audience="brothers"><strong>برادران</strong><small>۱۲ سال + دوره حدیث</small></button>
+            </div>
+          </section>
+
+          <section class="curriculum-step" id="curriculumYearStep" hidden>
+            <button class="curriculum-back" id="curriculumBackAudience" type="button">بازگشت به انتخاب گروه</button>
+            <h3 id="curriculumYearTitle">۲. سال تحصیلی را انتخاب کنید</h3>
+            <div class="curriculum-years" id="curriculumYears"></div>
+          </section>
+
+          <section class="curriculum-step" id="curriculumBooksStep" hidden>
+            <button class="curriculum-back" id="curriculumBackYear" type="button">بازگشت به سال‌ها</button>
+            <div class="curriculum-books-heading">
+              <div><h3 id="curriculumBooksTitle">کتاب‌های این سال</h3><p id="curriculumBooksCount"></p></div>
+              <label class="curriculum-select-all"><input type="checkbox" id="curriculumSelectAll"> انتخاب همه</label>
+            </div>
+            <div class="curriculum-book-grid" id="curriculumBookGrid"></div>
+            <p class="curriculum-empty" id="curriculumEmpty" hidden>برای این سال هنوز کتابی ثبت نشده است.</p>
+            <div class="curriculum-buy-actions">
+              <button class="curriculum-buy-all" id="curriculumBuyAll" type="button">خرید همه کتاب‌ها</button>
+              <button class="curriculum-buy-selected" id="curriculumBuySelected" type="button">خرید کتاب‌های انتخابی (<span id="curriculumSelectedCount">۰</span>)</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+<!-- CATEGORIES -->
+      <section class="categories" id="categories">
+        <div class="container">
+          <div class="section-title">
+            <div>
+              <h2>دسته‌بندی محصولات</h2>
+              <span>دسته‌بندی</span>
+            </div>
+
+            <button id="allCategoriesBtn" type="button">مشاهده همه</button>
+          </div>
+
+          <div class="category-carousel">
+            <button
+              class="category-arrow category-arrow-right"
+              type="button"
+              aria-label="حرکت دسته‌بندی‌ها به راست"
+              data-category-scroll="right"
+            >
+              ❯
+            </button>
+            <div class="category-grid">
+              <button class="category-card" data-category="کتاب" type="button">
+                <div class="category-icon category-icon-art"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 10.5c7-2.5 12-1.4 17 2.2v26c-5-3.6-10-4.7-17-2.2zM41 10.5c-7-2.5-12-1.4-17 2.2v26c5-3.6 10-4.7 17-2.2z"/><path d="M12 17c3-.7 6-.4 9 1M12 23c3-.7 6-.4 9 1M36 17c-3-.7-6-.4-9 1M36 23c-3-.7-6-.4-9 1"/></svg></div>
+                <strong>کتاب</strong>
+                <span>کتاب‌های منتخب</span>
+              </button>
+
+              <button class="category-card" data-category="قرآن" type="button">
+                <div class="category-icon category-icon-art"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 9h30v30H9zM15 15h18v18H15z"/><path d="M24 18v12M18 24h12M24 6v3M24 39v3M6 24h3M39 24h3"/></svg></div>
+                <strong>قرآن</strong>
+                <span>قرآن و ترجمه</span>
+              </button>
+
+              <button
+                class="category-card"
+                data-category="محصولات قرآنی"
+                type="button"
+              >
+                <div class="category-icon category-icon-art"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 42 15v18L24 43 6 33V15z"/><path d="m6 15 18 10 18-10M24 25v18M16 10l18 10"/></svg></div>
+                <strong>محصولات قرآنی</strong>
+                <span>محصولات آموزشی</span>
+              </button>
+
+              <button
+                class="category-card"
+                data-category="محصولات فرهنگی"
+                type="button"
+              >
+                <div class="category-icon category-icon-art"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h32v25H8zM5 10h38v6H5zM24 10v31M24 10c-10 0-13-8-6-8 5 0 6 8 6 8Zm0 0c10 0 13-8 6-8-5 0-6 8-6 8Z"/></svg></div>
+                <strong>محصولات فرهنگی</strong>
+                <span>محصولات منتخب</span>
+              </button>
+            </div>
+            <button
+              class="category-arrow category-arrow-left"
+              type="button"
+              aria-label="حرکت دسته‌بندی‌ها به چپ"
+              data-category-scroll="left"
+            >
+              ❮
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPECIAL OFFERS: محصولات انتخاب‌شده از پنل مدیریت -->
+      <section class="best-sellers special-offers" id="specialOffers" hidden>
+        <div class="container">
+          <div class="section-title best-sellers-title">
+            <div>
+              <h2>فروش ویژه</h2>
+              <p>محصولات تخفیف‌دار فروشگاه</p>
+            </div>
+
+            <button
+              class="featured-view-all"
+              type="button"
+              data-target="specialOffers"
+            >
+              مشاهده همه
+            </button>
+          </div>
+
+          <div class="best-sellers-carousel">
+            <button
+              class="best-sellers-arrow best-sellers-arrow-right"
+              type="button"
+              aria-label="حرکت محصولات فروش ویژه به راست"
+              data-special-offers-scroll="right"
+            >
+              ❯
+            </button>
+
+            <div
+              class="best-sellers-grid"
+              id="specialOffersGrid"
+              aria-live="polite"
+            ></div>
+
+            <button
+              class="best-sellers-arrow best-sellers-arrow-left"
+              type="button"
+              aria-label="حرکت محصولات فروش ویژه به چپ"
+              data-special-offers-scroll="left"
+            >
+              ❮
+            </button>
+          </div>
+
+          <p class="best-sellers-empty" id="specialOffersEmpty" hidden>
+            فعلاً محصولی برای فروش ویژه انتخاب نشده است.
+          </p>
+        </div>
+      </section>
+
+      <!-- NEW PRODUCTS: محصولاتی که از پنل مدیریت به‌عنوان جدید علامت‌گذاری می‌شوند -->
+      <section class="best-sellers new-products" id="newProducts" hidden>
+        <div class="container">
+          <div class="section-title best-sellers-title">
+            <div>
+              <h2>محصولات جدید</h2>
+              <span>تازه‌های فروشگاه</span>
+            </div>
+            <button
+              class="featured-view-all"
+              type="button"
+              data-target="newProducts"
+            >
+              مشاهده همه
+            </button>
+          </div>
+          <div class="best-sellers-carousel">
+            <button
+              class="best-sellers-arrow best-sellers-arrow-right"
+              type="button"
+              aria-label="حرکت محصولات جدید به راست"
+              data-new-products-scroll="right"
+            >
+              ❯
+            </button>
+            <div
+              class="best-sellers-grid"
+              id="newProductsGrid"
+              aria-live="polite"
+            ></div>
+            <button
+              class="best-sellers-arrow best-sellers-arrow-left"
+              type="button"
+              aria-label="حرکت محصولات جدید به چپ"
+              data-new-products-scroll="left"
+            >
+              ❮
+            </button>
+          </div>
+          <p class="best-sellers-empty" id="newProductsEmpty" hidden>
+            فعلاً محصولی به‌عنوان محصول جدید انتخاب نشده است.
+          </p>
+        </div>
+      </section>
+
+      <!-- BEST SELLERS: افزوده‌شده بدون تغییر سایر بخش‌ها -->
+      <section class="best-sellers" id="bestSellers">
+        <div class="container">
+          <div class="section-title best-sellers-title">
+            <div>
+              <h2>محصولات پرفروش</h2>
+              <span>انتخاب مشتریان</span>
+            </div>
+            <button
+              class="featured-view-all"
+              type="button"
+              data-target="bestSellers"
+            >
+              مشاهده همه
+            </button>
+          </div>
+          <div class="best-sellers-carousel">
+            <button
+              class="best-sellers-arrow best-sellers-arrow-right"
+              type="button"
+              aria-label="حرکت محصولات پرفروش به راست"
+              data-best-sellers-scroll="right"
+            >
+              ❯
+            </button>
+            <div
+              class="best-sellers-grid"
+              id="bestSellersGrid"
+              aria-live="polite"
+            ></div>
+            <button
+              class="best-sellers-arrow best-sellers-arrow-left"
+              type="button"
+              aria-label="حرکت محصولات پرفروش به چپ"
+              data-best-sellers-scroll="left"
+            >
+              ❮
+            </button>
+          </div>
+          <p class="best-sellers-empty" id="bestSellersEmpty" hidden>
+            هنوز محصولی برای نمایش وجود ندارد.
+          </p>
+        </div>
+      </section>
+
+
+
+      <!-- PRODUCTS -->
+      <section class="products" id="products">
+        <div class="container">
+          <div class="section-title">
+            <div>
+              <h2 id="productsTitle">محصولات فروشگاه</h2>
+              <span>فروشگاه</span>
+            </div>
+
+            <div class="products-heading-actions"><button id="clearFilterBtn" type="button">همه محصولات</button></div>
+          </div>
+
+          <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+          <div class="no-result" id="noResult" style="display: none">
+            محصولی پیدا نشد.
+          </div>
+        </div>
+      </section>
+
+      <!-- PUBLISHERS -->
+      <section class="publishers" id="publishers">
+        <div class="container">
+          <div class="section-title publishers-title">
+            <div>
+              <h2>ناشران منتخب</h2>
+              <span>همراهان نشر</span>
+            </div>
+          </div>
+
+          <div class="publisher-carousel" aria-label="ناشران منتخب">
+            <button
+              class="publisher-arrow publisher-arrow-right"
+              type="button"
+              aria-label="حرکت ناشران به راست"
+              data-publisher-scroll="right"
+            >
+              ❯
+            </button>
+            <div class="publisher-grid" id="publishersGrid">
+              <article class="publisher-card">
+                <div class="publisher-logo" aria-hidden="true">
+                  <span>ن</span>
+                </div>
+                <h3>نشر احسان</h3>
+                <p>آثار و کتاب‌های منتخب</p>
+                <a href="#products" class="publisher-link">مشاهده کتاب‌ها</a>
+              </article>
+
+              <article class="publisher-card">
+                <div class="publisher-logo" aria-hidden="true">
+                  <span>ح</span>
+                </div>
+                <h3>انتشارات حافظ ابرو</h3>
+                <p>آثار و کتاب‌های منتخب</p>
+                <a href="#products" class="publisher-link">مشاهده کتاب‌ها</a>
+              </article>
+
+              <article class="publisher-card">
+                <div class="publisher-logo" aria-hidden="true">
+                  <span>ک</span>
+                </div>
+                <h3>انتشارات کردستان</h3>
+                <p>آثار و کتاب‌های منتخب</p>
+                <a href="#products" class="publisher-link">مشاهده کتاب‌ها</a>
+              </article>
+
+              <article class="publisher-card">
+                <div class="publisher-logo" aria-hidden="true">
+                  <span>ج</span>
+                </div>
+                <h3>شیخ‌الاسلام احمد جام</h3>
+                <p>آثار و کتاب‌های منتخب</p>
+                <a href="#products" class="publisher-link">مشاهده کتاب‌ها</a>
+              </article>
+
+              <article class="publisher-card">
+                <div class="publisher-logo" aria-hidden="true">
+                  <span>ص</span>
+                </div>
+                <h3>انتشارات صدیقی</h3>
+                <p>آثار و کتاب‌های منتخب</p>
+                <a href="#products" class="publisher-link">مشاهده کتاب‌ها</a>
+              </article>
+            </div>
+            <button
+              class="publisher-arrow publisher-arrow-left"
+              type="button"
+              aria-label="حرکت ناشران به چپ"
+              data-publisher-scroll="left"
+            >
+              ❮
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about" id="about">
+        <div class="container about-box">
+          <div>
+            <span>درباره ما</span>
+            <h2>کتاب رحمانی</h2>
+
+            <p>
+              کتاب رحمانی در زمینه چاپ، انتشار و فروش کتاب‌های دینی فعالیت
+              می‌کند. هدف ما این است که کتاب‌های دینی معتبر را با کیفیت مناسب و
+              قیمتی متعادل، آسان‌تر در دسترس علاقه‌مندان قرار دهیم و در گسترش
+              فرهنگ مطالعه و افزایش آگاهی دینی نقش داشته باشیم. ما در انتخاب و
+              ارائه محصولات، به اصالت و اعتبار کتاب‌ها، کیفیت چاپ و تنوع آثار
+              توجه ویژه‌ای داریم. همچنین تلاش می‌کنیم با ارسال سریع و ارائه
+              خدمات مناسب، تجربه‌ای ساده و رضایت‌بخش برای مشتریان فراهم کنیم.
+              کتاب رحمانی تلاش می‌کند با ارائه مجموعه‌ای متنوع از آثار دینی،
+              همراهی قابل اعتماد برای علاقه‌مندان به مطالعه و معارف دینی باشد.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <!-- معرفی انتشارات -->
+        <div class="footer-brand" id="footerBrand">
+          <h3 id="footerTitle">کتاب رحمانی</h3>
+          <p id="footerDescription">فروشگاه کتاب، قرآن و محصولات فرهنگی</p>
+        </div>
+
+        <div class="footer-contact">
+          <h3>ارتباط با انتشارات</h3>
+
+          <a href="#" id="footerPhone">
+            <svg
+              class="footer-contact-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2
+            19.8 19.8 0 0 1-8.63-3.07
+            19.5 19.5 0 0 1-6-6
+            A19.8 19.8 0 0 1 2.12 4.2
+            2 2 0 0 1 4.11 2h3
+            a2 2 0 0 1 2 1.72
+            c.12.96.36 1.9.7 2.8
+            a2 2 0 0 1-.45 2.11L8.1 9.9
+            a16 16 0 0 0 6 6l1.27-1.26
+            a2 2 0 0 1 2.11-.45
+            c.9.34 1.84.58 2.8.7
+            A2 2 0 0 1 22 16.92Z"
+              />
+            </svg>
+            <span>شماره تماس</span>
+          </a>
+
+          <a href="#" id="footerEmail">
+            <svg
+              class="footer-contact-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+            <span>ایمیل</span>
+          </a>
+
+          <a href="" id="footerAddress">
+            <svg
+              class="footer-contact-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span>آدرس</span>
+          </a>
+        </div>
+
+        <!-- شبکه‌های اجتماعی -->
+
+        <div class="footer-social">
+          <h3>ما رادنبال کنید</h3>
+
+                    <a
+            href="#"
+            id="footerInstagram"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img class="footer-social-icon" src="assets/instagram.png" alt="" aria-hidden="true" />
+            <span>اینستاگرام</span>
+          </a>
+
+          <a
+            href="#"
+            id="footerTelegram"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img class="footer-social-icon" src="assets/telegram.png" alt="" aria-hidden="true" />
+            <span>تلگرام</span>
+          </a>
+
+          <a
+            href="#"
+            id="footerWhatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img class="footer-social-icon" src="assets/whatsapp.png" alt="" aria-hidden="true" />
+            <span>واتساپ</span>
+          </a>
+
+          <a
+            href="#"
+            id="footerRubika"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img class="footer-social-icon" src="assets/rubika.png" alt="" aria-hidden="true" />
+            <span>روبیکا</span>
+          </a>
+
+          <a
+            href="#"
+            id="footerBale"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img class="footer-social-icon" src="assets/bale.png" alt="" aria-hidden="true" />
+            <span>بله</span>
+          </a>
+        </div>
+
+        <!-- خدمات -->
+        <div class="footer-services">
+          <h3>خدمات</h3>
+          <a href="#">پیگیری سفارش</a>
+          <a href="#">راهنمای خرید</a>
+          <a href="#">روش‌های ارسال</a>
+          <a href="#faq">سؤالات متداول</a>
+          <a href="#wholesale" id="footerWholesaleLink">فروش عمده</a>
+        </div>
+      </div>
+
+      <!-- حقوق سایت -->
+      <div class="footer-bottom">
+        <p>تمام حقوق این سایت متعلق به کتاب رحمانی است.</p>
+      </div>
+    </footer>
+
+    <!-- CART MODAL -->
+    <div
+      class="modal"
+      id="cartModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cartModalTitle"
+    >
+      <div class="modal-box">
+        <button
+          class="close-modal"
+          data-close="cartModal"
+          type="button"
+          aria-label="بستن سبد خرید"
+        >
+          ×
+        </button>
+
+        <h2 id="cartModalTitle">سبد خرید</h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+          مجموع:
+          <strong id="cartTotal">۰ تومان</strong>
+        </div>
+
+        <button class="checkout-btn" id="checkoutBtn" type="button">
+          ادامه و ثبت سفارش
+        </button>
+      </div>
+    </div>
+
+    <!-- ORDER INFORMATION MODAL -->
+    <div
+      class="modal"
+      id="orderInfoModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="orderInfoTitle"
+    >
+      <div class="modal-box">
+        <h2 id="orderInfoTitle">مشخصات سفارش</h2>
+
+        <p class="modal-text">
+          برای ارسال سفارش، اطلاعات گیرنده و نشانی دقیق را وارد کنید.
+        </p>
+
+        <form id="orderInfoForm">
+          <label for="orderFirstName">نام</label>
+          <input
+            class="modal-input"
+            id="orderFirstName"
+            name="firstName"
+            type="text"
+            placeholder="نام"
+            autocomplete="given-name"
+            required
+          />
+
+          <label for="orderLastName">نام خانوادگی</label>
+          <input
+            class="modal-input"
+            id="orderLastName"
+            name="lastName"
+            type="text"
+            placeholder="نام خانوادگی"
+            autocomplete="family-name"
+            required
+          />
+
+          <label for="orderPhone">شماره موبایل گیرنده</label>
+          <input
+            class="modal-input"
+            id="orderPhone"
+            name="phone"
+            type="tel"
+            inputmode="numeric"
+            maxlength="11"
+            placeholder="09123456789"
+            autocomplete="tel"
+            required
+          />
+
+          <label for="orderProvince">استان</label>
+          <select
+            class="modal-input"
+            id="orderProvince"
+            name="province"
+            autocomplete="address-level1"
+            required
+          >
+            <option value="">ابتدا استان را انتخاب کنید</option>
+          </select>
+
+          <label for="orderCity">شهر</label>
+          <select
+            class="modal-input"
+            id="orderCity"
+            name="city"
+            autocomplete="address-level2"
+            required
+            disabled
+          >
+            <option value="">ابتدا استان را انتخاب کنید</option>
+          </select>
+
+          <label for="orderAddress">آدرس کامل</label>
+          <textarea
+            class="modal-input"
+            id="orderAddress"
+            name="address"
+            placeholder="خیابان، کوچه، نام ساختمان و..."
+            autocomplete="street-address"
+            required
+          ></textarea>
+
+          <label for="orderPlaque">پلاک</label>
+          <input
+            class="modal-input"
+            id="orderPlaque"
+            name="plaque"
+            type="text"
+            placeholder="شماره پلاک"
+            required
+          />
+
+          <label for="orderUnit">واحد (اختیاری)</label>
+          <input
+            class="modal-input"
+            id="orderUnit"
+            name="unit"
+            type="text"
+            placeholder="شماره واحد"
+          />
+
+          <label for="orderPostalCode">کد پستی</label>
+          <input
+            class="modal-input"
+            id="orderPostalCode"
+            name="postalCode"
+            type="text"
+            inputmode="numeric"
+            maxlength="10"
+            placeholder="کد پستی ۱۰ رقمی"
+            autocomplete="postal-code"
+            required
+          />
+
+          <label for="orderShippingMethod">روش ارسال</label>
+          <select
+            class="modal-input"
+            id="orderShippingMethod"
+            name="shippingMethod"
+            required
+          >
+            <option value="">روش ارسال را انتخاب کنید</option>
+            <option value="پست پیشتاز">پست پیشتاز</option>
+            <option value="پستکس">پستکس</option>
+            <option value="تاپین">تاپین</option>
+          </select>
+
+          <p class="modal-text" id="shippingMethodNote">
+            هزینه ارسال در مرحله تأیید نهایی نمایش داده می‌شود.
+          </p>
+
+          <label for="orderDeliveryNote">توضیحات تحویل (اختیاری)</label>
+          <textarea
+            class="modal-input"
+            id="orderDeliveryNote"
+            name="deliveryNote"
+            placeholder="توضیحات لازم برای تحویل سفارش"
+          ></textarea>
+
+          <button class="checkout-btn" id="saveOrderInfoBtn" type="submit">
+            ثبت مشخصات و ادامه
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ORDER CONFIRMATION MODAL -->
+    <div
+      class="modal"
+      id="orderConfirmationModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="orderConfirmationTitle"
+    >
+      <div class="modal-box">
+        <button
+          class="close-modal"
+          data-close="orderConfirmationModal"
+          type="button"
+          aria-label="بستن تأیید سفارش"
+        >
+          ×
+        </button>
+
+        <h2 id="orderConfirmationTitle">تأیید نهایی سفارش</h2>
+
+        <div id="orderConfirmationDetails"></div>
+
+        <div class="cart-total">
+          مبلغ کالاها:
+          <strong id="confirmationSubtotal">۰ تومان</strong>
+        </div>
+
+        <div class="cart-total">
+          هزینه ارسال:
+          <strong id="confirmationShippingCost">۰ تومان</strong>
+        </div>
+
+        <div class="cart-total">
+          مبلغ نهایی:
+          <strong id="confirmationGrandTotal">۰ تومان</strong>
+        </div>
+
+        <button class="checkout-btn" id="confirmOrderBtn" type="button">
+          تأیید و ثبت سفارش
+        </button>
+
+        <button class="secondary-btn" id="backToOrderInfoBtn" type="button">
+          بازگشت و ویرایش اطلاعات
+        </button>
+      </div>
+    </div>
+
+    <!-- ورود و ثبت‌نام -->
+    <div
+      class="modal login-modal"
+      id="loginModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="loginModalTitle"
+    >
+      <div class="login-layout" dir="rtl">
+        <!-- لوگو بالای کادر -->
+        <div class="login-brand">
+          <img src="logo.png" alt="لوگوی کتاب رحمانی" />
+          <h2>کتاب رحمانی</h2>
+          <p>فروشگاه کتاب، قرآن و محصولات فرهنگی</p>
+        </div>
+
+        <!-- کادر اصلی -->
+        <div class="modal-box login-box">
+          <button
+            class="close-modal"
+            data-close="loginModal"
+            type="button"
+            aria-label="بستن"
+          >
+            ×
+          </button>
+
+          <!-- سه دایره مراحل -->
+          <div class="login-progress" aria-label="مراحل ثبت‌نام">
+            <span class="progress-dot" id="loginDot3">۳</span>
+            <span class="progress-line" id="loginLine2"></span>
+            <span class="progress-dot" id="loginDot2">۲</span>
+            <span class="progress-line" id="loginLine1"></span>
+            <span class="progress-dot active" id="loginDot1">۱</span>
+          </div>
+
+          <!-- مرحله اول -->
+          <div id="registerStep1" class="login-step">
+            <h2 id="loginModalTitle">ورود یا ثبت‌نام</h2>
+            <p class="modal-text">شماره موبایل خود را وارد کنید.</p>
+
+            <label class="login-label" for="userPhone">شماره موبایل</label>
+            <input
+              class="modal-input login-input"
+              id="userPhone"
+              type="tel"
+              inputmode="numeric"
+              maxlength="11"
+              placeholder="09123456789"
+            />
+
+            <button
+              class="checkout-btn login-submit"
+              id="sendCodeBtn"
+              type="button"
+            >
+              ادامه
+            </button>
+          </div>
+
+          <!-- مرحله دوم: ورود کد تأیید -->
+          <div id="registerStep2" class="login-step" style="display: none">
+            <h2>تأیید شماره موبایل</h2>
+            <p class="modal-text">
+              کد تأیید ارسال‌شده به شماره موبایل خود را وارد کنید.
+            </p>
+            <div class="verification-codes" dir="ltr">
+              <input
+                class="verification-digit"
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                aria-label="رقم اول"
+              />
+              <input
+                class="verification-digit"
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                aria-label="رقم دوم"
+              />
+              <input
+                class="verification-digit"
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                aria-label="رقم سوم"
+              />
+              <input
+                class="verification-digit"
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                aria-label="رقم چهارم"
+              />
+              <input
+                class="verification-digit"
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                aria-label="رقم پنجم"
+              />
+              <input
+                class="verification-digit"
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                aria-label="رقم ششم"
+              />
+            </div>
+
+            <input id="verifyCode" type="hidden" value="" />
+
+            <button
+              class="checkout-btn login-submit"
+              id="verifyCodeBtn"
+              type="button"
+            >
+              تأیید و ادامه
+            </button>
+          </div>
+
+          <!-- مرحله سوم -->
+          <div id="registerStep3" class="login-step" style="display: none">
+            <h2>تکمیل ثبت‌نام</h2>
+            <p class="modal-text">نام خود را وارد کنید.</p>
+
+            <label class="login-label" for="userName">نام نمایشی</label>
+            <input
+              class="modal-input login-input"
+              id="userName"
+              type="text"
+              placeholder="نام شما"
+            />
+
+            <button
+              class="checkout-btn login-submit"
+              id="finishRegisterBtn"
+              type="button"
+            >
+              تکمیل ثبت‌نام
+            </button>
+          </div>
+
+          <!-- پیام موفقیت -->
+          <div
+            id="registerSuccess"
+            class="login-step"
+            style="display: none; text-align: center"
+          >
+            <div class="login-success-icon">✓</div>
+            <h2>ثبت‌نام موفق بود</h2>
+            <p class="modal-text">به کتاب رحمانی خوش آمدید.</p>
+          </div>
+        </div>
+
+        <p class="login-footer">کتاب رحمانی</p>
+      </div>
+    </div>
+
+    <!-- PROFILE MODAL -->
+    <div
+      class="modal"
+      id="profileModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="profileModalTitle"
+    >
+      <div class="modal-box profile-box account-dashboard">
+        <button
+          id="closeProfileModal"
+          class="close-modal"
+          type="button"
+          aria-label="بستن"
+        >
+          ×
+        </button>
+
+        <!-- منوی کناری سمت راست -->
+        <aside class="account-sidebar">
+          <div class="account-brand">
+            <div class="profile-avatar">👤</div>
+            <h2 id="profileModalTitle">حساب کاربری من</h2>
+            <p id="profileStatus">● وارد شده</p>
+          </div>
+
+          <nav class="account-nav" aria-label="منوی حساب کاربری">
+            <button
+              class="account-nav-btn active"
+              type="button"
+              data-account-view="dashboard"
+            >
+              🏠 پیشخوان
+            </button>
+            <button
+              class="account-nav-btn"
+              type="button"
+              data-account-view="orders"
+            >
+              📦 سفارش‌های من
+            </button>
+            <button
+              class="account-nav-btn"
+              type="button"
+              data-account-view="info"
+            >
+              👤 اطلاعات شخصی
+            </button>
+            <button
+              class="account-nav-btn"
+              type="button"
+              data-account-view="addresses"
+            >
+              📍 آدرس‌های من <b id="addressesCount">۰</b>
+            </button>
+            <button
+              class="account-nav-btn"
+              type="button"
+              data-account-view="favorites"
+            >
+              ❤️ علاقه‌مندی‌ها <b id="favoritesCount">۰</b>
+            </button>
+            <button
+              class="account-nav-btn"
+              type="button"
+              data-account-view="reviews"
+            >
+              💬 نظرات من <b id="myReviewsCount">۰</b>
+            </button>
+            <button class="account-nav-btn" type="button" data-account-view="loyalty">🎁 باشگاه مشتریان</button>
+            <button id="logoutBtn" class="account-nav-btn logout" type="button">
+              🚪 خروج از حساب
+            </button>
+          </nav>
+        </aside>
+
+        <!-- محتوای اصلی سمت چپ -->
+        <main class="account-main">
+          <!-- پیشخوان -->
+          <section class="account-view active" id="accountDashboardView">
+            <div class="account-welcome">
+              <span>به فروشگاه کتاب رحمانی خوش آمدید</span>
+              <h2>
+                سلام، <strong id="dashboardUserName">کاربر عزیز</strong> 👋
+              </h2>
+              <p>از این بخش می‌توانید حساب و سفارش‌های خود را مدیریت کنید.</p>
+            </div>
+
+            <div class="account-stats">
+              <article class="account-stat">
+                <span>📦</span>
+                <small>همه سفارش‌ها</small>
+                <strong id="dashboardOrdersCount">۰</strong>
+              </article>
+              <article class="account-stat">
+                <span>✅</span>
+                <small>سفارش‌های تکمیل‌شده</small>
+                <strong id="dashboardCompletedCount">۰</strong>
+              </article>
+              <article class="account-stat">
+                <span>💳</span>
+                <small>مجموع خریدها</small>
+                <strong id="dashboardPurchaseTotal">۰ تومان</strong>
+              </article>
+              <article class="account-stat">
+                <span>❤️</span>
+                <small>علاقه‌مندی‌ها</small>
+                <strong id="dashboardFavoritesCount">۰</strong>
+              </article>
+            </div>
+
+            <div class="account-panel">
+              <div class="account-panel-heading">
+                <h3>آخرین سفارش‌ها</h3>
+                <button
+                  type="button"
+                  class="account-text-btn"
+                  data-account-view="orders"
+                >
+                  مشاهده همه
+                </button>
+              </div>
+              <div id="dashboardRecentOrders">
+                <p class="no-result">هنوز سفارشی ثبت نکرده‌اید.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- سفارش‌ها -->
+          <section class="account-view" id="accountOrdersView" hidden>
+            <div class="account-page-heading">
+              <h2>📦 سفارش‌های من</h2>
+              <p>وضعیت سفارش‌های ثبت‌شده خود را مشاهده کنید.</p>
+            </div>
+            <div id="accountOrdersList">
+              <p class="no-result">در حال بارگذاری سفارش‌ها...</p>
+            </div>
+          </section>
+
+          <!-- جزئیات سفارش -->
+          <section class="account-view" id="accountOrderDetailsView" hidden>
+            <div class="account-page-heading account-order-details-heading">
+              <div>
+                <h2>🧾 جزئیات سفارش</h2>
+                <p id="accountOrderDetailsSubtitle">اطلاعات کامل سفارش شما</p>
+              </div>
+              <button type="button" class="secondary-btn" id="backToOrdersBtn">بازگشت به سفارش‌ها</button>
+            </div>
+            <div id="accountOrderDetailsContent"></div>
+            <div class="account-order-details-actions">
+              <button type="button" class="primary-btn" id="accountOrderInvoiceBtn">🖨️ چاپ / دریافت فاکتور</button>
+            </div>
+          </section>
+
+          <!-- اطلاعات شخصی -->
+          <section class="account-view" id="accountInfoView" hidden>
+            <div class="account-page-heading">
+              <h2>👤 اطلاعات شخصی</h2>
+              <p>اطلاعات حساب کاربری شما</p>
+            </div>
+            <div class="account-panel account-personal-info">
+              <div class="profile-item">
+                <span class="profile-icon">👤</span>
+                <div>
+                  <small>نام و نام خانوادگی</small
+                  ><strong id="profileUserName">---</strong>
+                </div>
+              </div>
+              <div class="profile-item">
+                <span class="profile-icon">📱</span>
+                <div>
+                  <small>شماره موبایل</small
+                  ><strong id="profileUserPhone">---</strong>
+                </div>
+              </div>
+              <button id="accountInfoBtn" class="checkout-btn" type="button">
+                ویرایش اطلاعات
+              </button>
+            </div>
+          </section>
+
+          <!-- آدرس‌ها -->
+          <section class="account-view" id="accountAddressesView" hidden>
+            <div class="account-page-heading">
+              <h2>📍 آدرس‌های من</h2>
+              <p>مدیریت نشانی‌های تحویل سفارش</p>
+            </div>
+            <div class="account-addresses-toolbar">
+              <p>نشانی‌های ذخیره‌شده برای تحویل سفارش‌ها</p>
+              <button id="myAddressesBtn" class="checkout-btn" type="button">
+                <span aria-hidden="true">＋</span> افزودن آدرس جدید
+              </button>
+            </div>
+            <div id="addressesList" class="account-addresses-grid" aria-live="polite">
+              <p class="account-addresses-empty">در حال بارگذاری آدرس‌ها...</p>
+            </div>
+          </section>
+
+          <!-- علاقه‌مندی‌ها -->
+          <section class="account-view" id="accountFavoritesView" hidden>
+            <div class="account-page-heading">
+              <h2>❤️ علاقه‌مندی‌های من</h2>
+              <p>محصولاتی که ذخیره کرده‌اید</p>
+            </div>
+            <p id="favoritesEmpty" class="no-result">
+              هنوز محصولی به علاقه‌مندی‌ها اضافه نکرده‌اید.
+            </p>
+            <div class="product-grid" id="favoritesGrid"></div>
+            <button id="backToProfileBtn" class="secondary-btn" type="button">
+              بازگشت به پیشخوان
+            </button>
+          </section>
+
+          <!-- نظرات من -->
+          <section class="account-view" id="accountReviewsView" hidden>
+            <div class="account-page-heading">
+              <h2>💬 نظرات من</h2>
+              <p>دیدگاه‌هایی که برای محصولات ثبت کرده‌اید؛ از همین بخش می‌توانید نظرهای خودتان را ویرایش یا حذف کنید.</p>
+            </div>
+            <div id="accountReviewsList">
+              <p class="no-result">در حال بارگذاری نظرها...</p>
+            </div>
+          </section>
+
+          <!-- باشگاه مشتریان -->
+          <section class="account-view" id="accountLoyaltyView" hidden>
+            <div class="account-page-heading"><h2>🎁 باشگاه مشتریان</h2><p>امتیازهای خرید و هدیه‌های قابل دریافت شما</p></div>
+            <div class="loyalty-balance-card"><span>موجودی امتیاز شما</span><strong id="loyaltyPointsBalance">۰</strong><small>امتیاز</small></div>
+            <div class="account-panel"><div class="account-panel-heading"><h3>هدیه‌های قابل دریافت</h3></div><div id="loyaltyRewardsList" class="loyalty-rewards-grid"></div></div>
+            <div class="account-panel"><div class="account-panel-heading"><h3>درخواست‌های هدیه من</h3></div><div id="loyaltyRequestsList"></div></div>
+            <div class="account-panel"><div class="account-panel-heading"><h3>تاریخچه امتیازها</h3></div><div id="loyaltyHistoryList"></div></div>
+            <div class="account-panel loyalty-rules"><h3>قوانین باشگاه مشتریان</h3><p id="loyaltyRulesText">امتیاز هر سفارش پس از تکمیل سفارش و فقط یک‌بار ثبت می‌شود.</p></div>
+          </section>
+
+        </main>
+      </div>
+    </div>
+
+    <!-- EDIT ACCOUNT MODAL -->
+    <div
+      class="modal"
+      id="editAccountModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="editAccountTitle"
+    >
+      <div class="modal-box">
+        <button
+          class="close-modal"
+          data-close="editAccountModal"
+          type="button"
+          aria-label="بستن ویرایش اطلاعات"
+        >
+          ×
+        </button>
+        <h2 id="editAccountTitle">👤 ویرایش اطلاعات شخصی</h2>
+        <p class="modal-text">اطلاعات حساب کاربری خود را ویرایش کنید.</p>
+
+        <label for="editAccountName">نام شما</label>
+        <input
+          class="modal-input"
+          id="editAccountName"
+          type="text"
+          placeholder="نام خود را وارد کنید"
+          autocomplete="name"
+        />
+
+        <label for="editAccountPhone">شماره موبایل</label>
+        <input
+          class="modal-input"
+          id="editAccountPhone"
+          type="tel"
+          inputmode="numeric"
+          maxlength="11"
+          placeholder="09123456789"
+          autocomplete="tel"
+        />
+
+        <button class="checkout-btn" id="saveAccountChangesBtn" type="button">
+          ذخیره تغییرات
+        </button>
+      </div>
+    </div>
+
+    <!-- FAVORITES LEGACY SECTION -->
+    <div id="profileFavoritesSection" style="display: none"></div>
+
+    <!-- ADD / EDIT ADDRESS MODAL -->
+    <div
+      class="modal"
+      id="addressesModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="addressesModalTitle"
+    >
+      <div class="modal-box">
+        <button
+          class="close-modal"
+          data-close="addressesModal"
+          type="button"
+          aria-label="بستن آدرس‌ها"
+        >
+          ×
+        </button>
+
+        <h2 id="addressesModalTitle">📍 آدرس‌های من</h2>
+
+        <p class="modal-text">آدرس‌های خود را مدیریت کنید.</p>
+
+        <h3 id="addressFormTitle">افزودن آدرس جدید</h3>
+
+        <form id="addressForm">
+          <label for="addressTitle">عنوان آدرس</label>
+          <input
+            class="modal-input"
+            id="addressTitle"
+            type="text"
+            placeholder="مثلاً خانه یا محل کار"
+            required
+          />
+
+          <label for="addressFirstName">نام</label>
+          <input
+            class="modal-input"
+            id="addressFirstName"
+            type="text"
+            placeholder="نام گیرنده"
+            autocomplete="given-name"
+            required
+          />
+
+          <label for="addressLastName">نام خانوادگی</label>
+          <input
+            class="modal-input"
+            id="addressLastName"
+            type="text"
+            placeholder="نام خانوادگی گیرنده"
+            autocomplete="family-name"
+            required
+          />
+
+          <label for="addressPhone">شماره موبایل گیرنده</label>
+          <input
+            class="modal-input"
+            id="addressPhone"
+            type="tel"
+            inputmode="numeric"
+            maxlength="11"
+            placeholder="09123456789"
+            autocomplete="tel"
+            required
+          />
+
+          <label for="addressProvince">استان</label>
+          <select
+            class="modal-input"
+            id="addressProvince"
+            autocomplete="address-level1"
+            required
+          >
+            <option value="">ابتدا استان را انتخاب کنید</option>
+          </select>
+
+          <label for="addressCity">شهر</label>
+          <select
+            class="modal-input"
+            id="addressCity"
+            autocomplete="address-level2"
+            required
+            disabled
+          >
+            <option value="">ابتدا استان را انتخاب کنید</option>
+          </select>
+
+          <label for="addressFull">آدرس کامل</label>
+          <textarea
+            class="modal-input"
+            id="addressFull"
+            placeholder="خیابان، کوچه، نام ساختمان و..."
+            autocomplete="street-address"
+            required
+          ></textarea>
+
+          <label for="addressPlaque">پلاک</label>
+          <input
+            class="modal-input"
+            id="addressPlaque"
+            type="text"
+            placeholder="شماره پلاک"
+            required
+          />
+
+          <label for="addressUnit">واحد (اختیاری)</label>
+          <input
+            class="modal-input"
+            id="addressUnit"
+            type="text"
+            placeholder="شماره واحد"
+          />
+
+          <label for="addressPostalCode">کد پستی</label>
+          <input
+            class="modal-input"
+            id="addressPostalCode"
+            type="text"
+            inputmode="numeric"
+            maxlength="10"
+            placeholder="کد پستی ۱۰ رقمی"
+            autocomplete="postal-code"
+            required
+          />
+
+          <label>
+            <input id="addressDefault" type="checkbox" />
+            انتخاب به‌عنوان آدرس پیش‌فرض
+          </label>
+
+          <button class="checkout-btn" id="saveAddressBtn" type="button">
+            ذخیره آدرس
+          </button>
+
+          <button
+            class="secondary-btn"
+            id="cancelAddressEditBtn"
+            type="button"
+            style="display: none"
+          >
+            لغو ویرایش
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- PRODUCT MODAL -->
+    <div
+      class="modal"
+      id="productModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="productModalTitle"
+    >
+      <div class="modal-box">
+        <button
+          class="close-modal"
+          data-close="productModal"
+          type="button"
+          aria-label="بستن جزئیات محصول"
+        >
+          ×
+        </button>
+
+        <h2 id="productModalTitle" class="visually-hidden">جزئیات محصول</h2>
+
+        <div id="productDetails"></div>
+      </div>
+    </div>
+
+    <!-- ORDERS MODAL -->
+    <div
+      class="modal"
+      id="myOrdersModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="myOrdersTitle"
+    >
+      <div class="modal-box">
+        <button
+          class="close-modal"
+          data-close="myOrdersModal"
+          type="button"
+          aria-label="بستن سفارش‌ها"
+        >
+          ×
+        </button>
+
+        <h2 id="myOrdersTitle">📦 سفارش‌های من</h2>
+        <div id="myOrdersList"></div>
+      </div>
+    </div>
+
+    <!-- GENERAL MESSAGE MODAL -->
+    <div
+      class="modal"
+      id="messageModal"
+      role="alertdialog"
+      aria-modal="true"
+      aria-labelledby="messageModalTitle"
+    >
+      <div class="modal-box">
+        <button
+          class="close-modal"
+          data-close="messageModal"
+          type="button"
+          aria-label="بستن پیام"
+        >
+          ×
+        </button>
+
+        <h2 id="messageModalTitle">پیام فروشگاه</h2>
+        <p id="messageModalText" class="modal-text"></p>
+
+        <button class="checkout-btn" id="messageModalOkBtn" type="button">
+          متوجه شدم
+        </button>
+      </div>
+    </div>
+
+    <!-- پنل ناشر داخلی سایت؛ فایل جداگانه‌ای لازم نیست -->
+    <section
+      id="publisherPortal"
+      class="publisher-portal"
+      aria-label="پنل ناشر"
+      dir="rtl"
+      hidden
+    >
+      <aside class="publisher-portal-sidebar" id="publisherPortalSidebar">
+        <div class="publisher-portal-brand">
+          کتاب رحمانی<small>پنل اختصاصی ناشر</small>
+        </div>
+        <button
+          type="button"
+          class="publisher-portal-nav active"
+          data-publisher-page="dashboard"
+        >
+          ▦ داشبورد
+        </button>
+        <button
+          type="button"
+          class="publisher-portal-nav"
+          data-publisher-page="orders"
+        >
+          🛍 سفارشات
+        </button>
+        <button
+          type="button"
+          class="publisher-portal-nav"
+          data-publisher-page="customers"
+        >
+          ♙ مشتری‌ها
+        </button>
+        <button
+          type="button"
+          class="publisher-portal-nav"
+          data-publisher-page="products"
+        >
+          ▤ محصولات من
+        </button>
+        <button
+          type="button"
+          class="publisher-portal-nav"
+          data-publisher-page="prices"
+        >
+          ٪ تغییر قیمت
+        </button>
+        <button
+          type="button"
+          class="publisher-portal-nav"
+          data-publisher-page="inventory"
+        >
+          ▤ موجودی کالا
+        </button>
+        <button
+          type="button"
+          class="publisher-portal-nav"
+          data-publisher-page="info"
+        >
+          👤 اطلاعات من
+        </button>
+        <button
+          type="button"
+          class="publisher-portal-nav publisher-portal-back"
+          id="publisherPortalBack"
+        >
+          ↩ بازگشت به فروشگاه
+        </button>
+      </aside>
+      <main class="publisher-portal-main">
+        <header class="publisher-portal-top">
+          <button
+            type="button"
+            id="publisherPortalMenu"
+            class="publisher-portal-menu"
+          >
+            ☰
+          </button>
+          <h2 id="publisherPortalTitle">داشبورد ناشر</h2>
+          <button
+            type="button"
+            id="publisherPortalLogout"
+            class="publisher-portal-logout"
+          >
+            خروج از پنل
+          </button>
+        </header>
+        <div class="publisher-portal-content">
+          <div class="publisher-portal-notice">
+            این پنل از اطلاعات همین مرورگر استفاده می‌کند. برای ورود امن ناشران
+            از دستگاه‌های مختلف، سرور و احراز هویت امن لازم است.
+          </div>
+          <section
+            class="publisher-portal-page active"
+            id="publisher-page-dashboard"
+          >
+            <div class="publisher-new-orders-panel publisher-portal-panel">
+              <div class="publisher-new-orders-heading">
+                <div>
+                  <h3>🛎️ سفارش‌های جدید</h3>
+                  <p>سفارش‌های تازه‌ای که شامل محصولات شما هستند در این قسمت نمایش داده می‌شوند.</p>
+                </div>
+                <span class="publisher-new-orders-count" id="publisherNewOrdersCount">۰ سفارش جدید</span>
+              </div>
+              <div class="publisher-new-orders-list" id="publisherNewOrdersList" aria-live="polite">
+                <p class="publisher-portal-empty">در حال بررسی سفارش‌ها...</p>
+              </div>
+            </div>
+            <div class="publisher-portal-cards">
+              <div class="publisher-portal-card">
+                <span>محصولات من</span
+                ><strong id="publisherStatProducts">۰</strong>
+              </div>
+              <div class="publisher-portal-card">
+                <span>سفارش‌های مرتبط</span
+                ><strong id="publisherStatOrders">۰</strong>
+              </div>
+              <div class="publisher-portal-card">
+                <span>موجودی کم</span><strong id="publisherStatLow">۰</strong>
+              </div>
+              <div class="publisher-portal-card">
+                <span>مشتری‌های مرتبط</span
+                ><strong id="publisherStatCustomers">۰</strong>
+              </div>
+            </div>
+            <div class="publisher-portal-panel">
+              <h3>آخرین سفارش‌های محصولات من</h3>
+              <div class="publisher-portal-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>شماره سفارش</th>
+                      <th>مشتری</th>
+                      <th>تاریخ</th>
+                      <th>مبلغ محصولات من</th>
+                      <th>وضعیت</th>
+                    </tr>
+                  </thead>
+                  <tbody id="publisherRecentOrders"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <section class="publisher-portal-page" id="publisher-page-orders">
+            <div class="publisher-portal-panel">
+              <h3>سفارش‌های محصولات ناشر</h3>
+              <div class="publisher-portal-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>شماره</th>
+                      <th>نام مشتری</th>
+                      <th>شماره مشتری</th>
+                      <th>نام گیرنده</th>
+                      <th>شماره گیرنده</th>
+                      <th>محصولات من</th>
+                      <th>مبلغ مرتبط</th>
+                      <th>وضعیت</th>
+                      <th>عملیات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="publisherOrdersTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <section class="publisher-portal-page" id="publisher-page-customers">
+            <div class="publisher-portal-panel">
+              <h3>مشتری‌های سفارش‌دهنده از محصولات من</h3>
+              <div class="publisher-portal-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>نام</th>
+                      <th>شماره تماس</th>
+                      <th>تعداد سفارش</th>
+                      <th>مبلغ خرید محصولات من</th>
+                    </tr>
+                  </thead>
+                  <tbody id="publisherCustomersTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <section class="publisher-portal-page" id="publisher-page-prices">
+            <div class="publisher-portal-panel">
+              <h3>تغییر قیمت محصولات من</h3>
+              <div class="publisher-portal-grid">
+                <label
+                  >اعمال تغییر روی<select id="publisherPriceScope">
+                    <option value="selected">محصولات انتخاب‌شده</option>
+                    <option value="category">یک دسته‌بندی</option>
+                    <option value="all">همه محصولات من</option>
+                  </select></label
+                >
+                <div
+                  class="publisher-selected-count"
+                  id="publisherSelectedPriceCount"
+                  aria-live="polite"
+                >
+                  ۰ محصول انتخاب شده است
+                </div>
+                <label id="publisherPriceCategoryWrap" hidden
+                  >انتخاب دسته‌بندی<select id="publisherPriceCategory">
+                    <option value="">یک دسته‌بندی انتخاب کنید</option>
+                  </select></label
+                ><label
+                  >نوع تغییر<select id="publisherPriceMode">
+                    <option value="increaseFixed">افزایش مبلغ ثابت</option>
+                    <option value="decreaseFixed">کاهش مبلغ ثابت</option>
+                    <option value="increasePercent">افزایش درصدی</option>
+                    <option value="decreasePercent">کاهش درصدی</option>
+                  </select></label
+                ><label
+                  >مقدار (تومان یا درصد)<input
+                    type="number"
+                    id="publisherPriceAmount"
+                    min="0"
+                    step="any"
+                    value="0"
+                /></label>
+              </div>
+              <div class="publisher-portal-actions">
+                <button type="button" id="publisherPreviewPrice">
+                  پیش‌نمایش تغییرات</button
+                ><button type="button" id="publisherApplyPrice">
+                  اعمال تغییرات</button
+                ><button
+                  type="button"
+                  class="secondary"
+                  id="publisherUndoPrice"
+                >
+                  برگرداندن آخرین تغییر
+                </button>
+              </div>
+              <p
+                id="publisherPricePreview"
+                class="publisher-portal-price-preview"
+              >
+                ابتدا محدوده را انتخاب و پیش‌نمایش را بررسی کن.
+              </p>
+              <div class="publisher-portal-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>محصول</th>
+                      <th>قیمت فعلی</th>
+                      <th>قیمت جدید</th>
+                    </tr>
+                  </thead>
+                  <tbody id="publisherPriceTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <section class="publisher-portal-page" id="publisher-page-products">
+            <div class="publisher-portal-panel">
+              <h3>محصولات من</h3>
+              <p class="publisher-portal-price-preview">
+                محصولات موردنظر را انتخاب کن، سپس برای تغییر قیمت به بخش «تغییر
+                قیمت» برو.
+              </p>
+              <div class="publisher-portal-actions">
+                <button type="button" id="publisherSelectAllProducts">
+                  انتخاب همه</button
+                ><button
+                  type="button"
+                  class="secondary"
+                  id="publisherClearProductSelection"
+                >
+                  پاک کردن انتخاب‌ها</button
+                ><button type="button" id="publisherGoToPriceChanges">
+                  تغییر قیمت محصولات انتخاب‌شده
+                </button>
+              </div>
+              <div class="publisher-portal-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>انتخاب</th>
+                      <th>نام محصول</th>
+                      <th>دسته‌بندی</th>
+                      <th>قیمت</th>
+                      <th>موجودی</th>
+                    </tr>
+                  </thead>
+                  <tbody id="publisherProductsTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <section class="publisher-portal-page" id="publisher-page-inventory">
+            <div class="publisher-portal-panel">
+              <h3>موجودی محصولات من</h3>
+              <div class="publisher-portal-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>محصول</th>
+                      <th>دسته‌بندی</th>
+                      <th>موجودی</th>
+                      <th>وضعیت</th>
+                      <th>عملیات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="publisherInventoryTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <section class="publisher-portal-page" id="publisher-page-info">
+            <div class="publisher-portal-panel">
+              <h3>اطلاعات من</h3>
+              <p class="publisher-portal-price-preview">
+                این اطلاعات فقط برای مشاهده است. برای اصلاح آن‌ها با مدیر سایت
+                تماس بگیر.
+              </p>
+              <div class="publisher-portal-grid">
+                <label
+                  >نام ناشر<input
+                    id="publisherInfoName"
+                    readonly
+                    aria-readonly="true" /></label
+                ><label
+                  >شماره موبایل<input
+                    id="publisherInfoPhone"
+                    readonly
+                    aria-readonly="true" /></label
+                ><label
+                  >توضیحات<textarea
+                    id="publisherInfoNotes"
+                    readonly
+                    aria-readonly="true"
+                  ></textarea></label
+                ><label
+                  >آدرس لوگوی ناشر<input
+                    id="publisherInfoLogo"
+                    readonly
+                    aria-readonly="true"
+                    placeholder="لوگویی ثبت نشده است"
+                /></label>
+              </div>
+              <div
+                id="publisherInfoLogoPreview"
+                class="publisher-portal-info-logo"
+                hidden
+              >
+                <img
+                  id="publisherInfoLogoImage"
+                  alt="لوگوی ناشر"
+                  style="
+                    max-width: 140px;
+                    max-height: 100px;
+                    object-fit: contain;
+                  "
+                />
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+      <div
+        class="publisher-order-modal"
+        id="publisherOrderDetailsModal"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="publisherOrderDetailsTitle"
+      >
+        <div class="publisher-order-modal-box">
+          <div class="publisher-order-modal-head">
+            <h3 id="publisherOrderDetailsTitle">جزئیات سفارش</h3>
+            <button
+              type="button"
+              class="publisher-order-modal-close"
+              data-publisher-close-details
+              aria-label="بستن"
+            >
+              ×
+            </button>
+          </div>
+          <div id="publisherOrderDetailsContent"></div>
+          <div class="publisher-order-modal-actions">
+            <button
+              type="button"
+              class="publisher-portal-small-btn"
+              id="publisherDetailsInvoice"
+            >
+              چاپ / دریافت فاکتور</button
+            ><button
+              type="button"
+              class="publisher-order-modal-secondary"
+              data-publisher-close-details
+            >
+              بستن
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <button type="button" class="support-float-button" id="supportFloatButton" aria-label="راهنمایی و پشتیبانی" title="راهنمایی و پشتیبانی">
+      <span class="support-float-icon" aria-hidden="true">
+        <svg class="support-icon-chat" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg>
+        <svg class="support-icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </span>
+    </button>
+    <section class="support-float-panel" id="supportFloatPanel" aria-label="گفت‌وگوی پشتیبانی" hidden>
+      <header class="support-float-header"><div class="support-header-info"><strong>پشتیبانی کتاب رحمانی</strong><div class="support-header-subline"><small>در مسیر خریدی آسان و مطمئن، همراه شما هستیم</small><a class="support-faq-link" id="footerFaqLink" href="#faq"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.82 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span>سؤالات متداول</span></a></div></div><button type="button" id="supportFloatClose" aria-label="بستن">×</button></header>
+      <div class="support-float-messages" id="supportFloatMessages" aria-live="polite"><p class="support-empty">سلام! چطور می‌توانیم کمکتان کنیم؟</p></div>
+      <form class="support-float-form support-composer" id="supportFloatForm">
+        <div class="support-attach-wrap"><button type="button" class="support-plus" data-support-attachment aria-label="پیوست عکس یا فایل" title="پیوست عکس یا فایل"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"/></svg></button><input type="file" id="supportFloatAttachment" accept="image/*,.pdf,.doc,.docx,.xls,.xlsx,.txt,.zip,.rar,.ppt,.pptx" multiple hidden></div>
+        <div class="support-compose-main"><div class="support-pending-files" id="supportFloatPending"></div><textarea id="supportFloatInput" rows="1" maxlength="2000" placeholder="پیامت را بنویس..."></textarea></div>
+        <button class="support-send" type="submit" aria-label="ارسال پیام"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(24 0) scale(-1 1)"><path d="M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z"/><path d="M6 12h16"/></g></svg></button>
+        <div class="support-emoji-wrap"><button type="button" class="support-emoji-toggle" aria-label="انتخاب شکلک" title="شکلک‌ها" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-face-slightly-smiling preview-icon" aria-hidden="true"><path d="M15 10V9"/><path d="M16.472 15a6 6 0 0 1-8.943 0"/><path d="M9 10V9"/><circle cx="12" cy="12" r="10"/></svg></button><div class="support-emoji-picker" id="supportFloatEmojiPicker" hidden></div></div>
+      </form>
+      
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
